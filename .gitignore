@@ -1,0 +1,13 @@
+# Dependencies — don't upload 50,000 npm files
+node_modules/
+
+# Environment variables — NEVER upload your passwords
+server/.env
+client/.env
+
+# Build output — not needed on GitHub
+client/dist/
+
+# OS junk files
+.DS_Store
+Thumbs.db
